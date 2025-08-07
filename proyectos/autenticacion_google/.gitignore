@@ -1,0 +1,11 @@
+# Carpetas de entorno virtual
+venv/
+.env/
+
+# Archivos de configuración privados
+.env
+__pycache__/
+
+# Archivos del editor
+.vscode/
+.idea/
