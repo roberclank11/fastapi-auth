@@ -97,7 +97,7 @@ async def find_by_email(
 @router.post(path="/admin", response_model=ResponseSchema, response_model_exclude_none=True)
 async def create_user(new_user: CreateUsuarioDTO, db: Session = Depends(get_db)):
     try:
-        if new_user.id_rol == 3:
+        if new_user.id_rol == 2:
             user_created: UsuarioDTO = await UserService.create(db, new_user)
         else:
             pass
